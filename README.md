@@ -44,4 +44,11 @@ Telegram 自带搜索对中文公开内容收录和匹配很弱：输入中文�
 
 本文的SOSO搜搜链接 https://t.me/soso?start=a_682469790 是作者的推广链接：你第一次通过它使用SOSO搜搜，作者可能获得SOSO搜搜推广计划的一点分成；你不需要付任何费用，机器人本身免费使用。分成规则以SOSO搜搜机器人内当前显示为准，本文不承诺任何收益。作者与SOSO搜搜官方无隶属关系。
 
-最后更新：2026-12-06
+## 相关页面
+
+- [SOSO搜搜邀请奖励怎么拿](https://xwdeshenghuo.github.io/telegram-jisou-guide/soso-invite-rewards.html)
+- [SOSO搜搜提现门槛多少](https://xwdeshenghuo.github.io/telegram-jisou-guide/soso-withdrawal.html)
+- [极搜关停后用什么替代](https://xwdeshenghuo.github.io/telegram-jisou-guide/jisou-alternative.html)
+- 姊妹站：[数卡星球 · AI订阅比价](https://shukaplanet.com/)
+
+最后更新：2026-12-15
