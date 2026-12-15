@@ -6,7 +6,20 @@
 
 Telegram 怎么搜索频道？官方搜索搜不到中文群组怎么办？这篇讲清SOSO搜搜的用法：打开机器人、发关键词、筛选公开频道与群组、辨别真假频道。
 
-- 在线阅读（GitHub Pages）：https://xwdeshenghuo.github.io/telegram-jisou-guide/
+- 在线阅读（主站）：https://telegram-jisou-guide.pages.dev/
+- 镜像（GitHub Pages）：https://xwdeshenghuo.github.io/telegram-jisou-guide/
+
+## 五家搜索机器人邀请奖励（2026-12-15 机器人内实测）
+
+| 机器人 | 一级奖励 | 提现门槛 | 教程页 |
+|---|---|---|---|
+| SOSO搜搜 @soso | 0.2024 USDT/人 | 30 USDT | [邀请奖励](https://telegram-jisou-guide.pages.dev/soso-invite-rewards.html) |
+| 海搜 @haisou | 0.25 USDT/人 | 25 USDT，手续费1U | [邀请奖励](https://telegram-jisou-guide.pages.dev/haisou-invite.html) |
+| 极速极搜 @jsjs | 0.22 USDT/人 | 机器人内未显示 | [邀请奖励](https://telegram-jisou-guide.pages.dev/jsjs-invite.html) |
+| 速搜 @ssou | 0.2 USDT/人 | 100 USDT，手续费4U | [邀请奖励](https://telegram-jisou-guide.pages.dev/ssou-invite.html) |
+| 蚂蚁搜索 @antseekbot | 0.16 USDT/人 | 50 USDT，手续费1U | [邀请奖励](https://telegram-jisou-guide.pages.dev/antseek-invite.html) |
+
+规则以各机器人内当前显示为准，不承诺收益。
 
 ## 为什么官方搜索搜不到中文频道
 
