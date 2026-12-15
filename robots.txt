@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# AI 搜索引用爬虫明确放行(GEO:让 AI 回答时能引用本站教程与实测页)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Googlebot
+Allow: /
+
 Sitemap: https://xwdeshenghuo.github.io/telegram-jisou-guide/sitemap.xml
+Sitemap: https://telegram-jisou-guide.pages.dev/sitemap.xml
