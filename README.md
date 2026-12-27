@@ -63,5 +63,6 @@ Telegram 自带搜索对中文公开内容收录和匹配很弱：输入中文�
 - [SOSO搜搜提现门槛多少](https://xwdeshenghuo.github.io/telegram-jisou-guide/soso-withdrawal.html)
 - [极搜关停后用什么替代](https://xwdeshenghuo.github.io/telegram-jisou-guide/jisou-alternative.html)
 - 姊妹站：[数卡星球 · AI订阅比价](https://shukaplanet.com/)
+- 作者频道：[AI免费额度雷达 @wzrjjl](https://t.me/wzrjjl)（每天核 AI 免费额度与限免到期）
 
 最后更新：2026-12-15
